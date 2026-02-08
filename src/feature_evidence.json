@@ -1,0 +1,27 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-replace-the-existing-instagram-url-across-the-site-with-this-new-link-exactly-https-www-instagram-com-s-qubemedia-igsh-ednkbm50nw5oazj2-utm-source-qr-update-any-places-where-the-instagram-link-appears-including-the-footer-social-icon-link-and-the-contact-section-instagram-card-link",
+      "featureTitle": "Replace the existing Instagram URL across the site with this new link exactly: https://www.instagram.com/s_qubemedia?igsh=eDNkbm50NW5oazJ2&utm_source=qr. Update any places where the Instagram link appears (including the Footer social icon link and the Contact section Instagram card link).",
+      "files": [
+        "frontend/src/components/Contact.tsx",
+        "frontend/src/components/Footer.tsx"
+      ],
+      "components": [
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "authorization@4.0.0",
+        "invite-links@3.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

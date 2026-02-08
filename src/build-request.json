@@ -1,0 +1,46 @@
+{
+  "kind": "build_request",
+  "title": "Replace Instagram link with provided URL",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-4",
+      "text": "Replace the existing Instagram URL across the site with this new link exactly: https://www.instagram.com/s_qubemedia?igsh=eDNkbm50NW5oazJ2&utm_source=qr. Update any places where the Instagram link appears (including the Footer social icon link and the Contact section Instagram card link).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "user-1"
+        ],
+        "quotes": [
+          "Can you remove and add this link instead of existing https://www.instagram.com/s_qubemedia?igsh=eDNkbm50NW5oazJ2&utm_source=qr"
+        ]
+      },
+      "acceptanceCriteria": [
+        "In `frontend/src/components/Footer.tsx`, the Instagram social link `href` is updated to `https://www.instagram.com/s_qubemedia?igsh=eDNkbm50NW5oazJ2&utm_source=qr`.",
+        "In `frontend/src/components/Contact.tsx`, the Instagram contact card `link` is updated to `https://www.instagram.com/s_qubemedia?igsh=eDNkbm50NW5oazJ2&utm_source=qr`.",
+        "Clicking the Instagram icon in the footer and the Instagram link in the Contact section both open the updated Instagram URL in a new tab."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify files under `frontend/src/components/ui` (compose them only)."
+  ],
+  "nonGoals": [
+    "No changes to backend canister logic or data models.",
+    "No redesign of the footer/contact layout beyond updating the Instagram URL."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  },
+  "userProfileUpdate": {
+    "goalsToAdd": [],
+    "goalsToRemove": [],
+    "preferencesToAdd": [],
+    "preferencesToRemove": [],
+    "miscToAdd": [],
+    "miscToRemove": [],
+    "fieldsToSet": {},
+    "fieldsToDelete": []
+  }
+}

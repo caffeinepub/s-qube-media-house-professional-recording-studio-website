@@ -1,0 +1,32 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-08T16:09:58.078Z",
+  "summary": "REQ-4 is partially implemented: the Instagram URL is updated in both Footer and Contact data, but the diff summary does not confirm that the Contact Instagram link opens in a new tab (target=\"_blank\") as required by the acceptance criteria.",
+  "missing_requirements": [
+    {
+      "id": "REQ-4",
+      "requirement": "Clicking the Instagram link in the Contact section opens the updated Instagram URL in a new tab.",
+      "reason": "The diff shows the Contact card data `link` updated, but the truncated diff does not show the rendered anchor element for the Instagram card (so `target=\"_blank\" rel=\"noopener noreferrer\"` cannot be verified).",
+      "evidence": [
+        "frontend/src/components/Contact.tsx (truncated)"
+      ]
+    }
+  ],
+  "hallucinated_features": [
+    {
+      "description": "Contact form submission behavior change making `message` optional (sending `message: formData.message || undefined`).",
+      "reason": "Not requested by REQ-4; requirement was limited to replacing Instagram URLs without other behavioral changes.",
+      "evidence": [
+        "frontend/src/components/Contact.tsx (truncated)"
+      ]
+    }
+  ],
+  "confidence": 0.62,
+  "changed_files": [
+    "frontend-file-summaries.txt",
+    "frontend/src/components/Contact.tsx",
+    "frontend/src/components/Footer.tsx",
+    "project_state.json"
+  ]
+}

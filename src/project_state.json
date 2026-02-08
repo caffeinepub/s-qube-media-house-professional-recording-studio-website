@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "Website project for S QUBE MEDIA HOUSE, with public/live deployment intent and existing components including Sqube Assist, a hidden submissions page, and an admin panel.",
+  "architectural_notes": [
+    "Routes/components referenced: /admin (secure admin panel), /view-data-9921 (hidden submissions page).",
+    "Deployment mode distinction: private draft vs public/live deployment."
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-deploy-the-existing-s-qube-media-house-app-as-a-public-live-production-internet-computer-website-so-that-any-visitor-can-access-the-home-page-without-needing-any-special-draft-testing-access",
+      "title": "Deploy the existing S QUBE MEDIA HOUSE app as a public/live (production) Internet Computer website so that any visitor can access the home page without needing any special draft/testing access.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-keep-the-existing-routes-working-in-the-public-deployment-view-data-9921-hidden-submissions-page-and-admin-secure-admin-page",
+      "title": "Keep the existing routes working in the public deployment: `/view-data-9921` (hidden submissions page) and `/admin` (secure admin page).",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-replace-the-existing-instagram-url-across-the-site-with-this-new-link-exactly-https-www-instagram-com-s-qubemedia-igsh-ednkbm50nw5oazj2-utm-source-qr-update-any-places-where-the-instagram-link-appears-including-the-footer-social-icon-link-and-the-contact-section-instagram-card-link",
+      "title": "Replace the existing Instagram URL across the site with this new link exactly: https://www.instagram.com/s_qubemedia?igsh=eDNkbm50NW5oazJ2&utm_source=qr. Update any places where the Instagram link appears (including the Footer social icon link and the Contact section Instagram card link).",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Deploy/launch the S QUBE MEDIA HOUSE site publicly (live/production) rather than private draft-only access",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Add/maintain hidden form submissions page accessible via /view-data-9921",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Provide secure admin panel at /admin",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Include Sqube Assist feature on the site",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Ensure the backend canister methods used by public visitors remain callable in the public deployment (contact form submission and Sqube Assist submission).",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Update/replace the existing Instagram link with https://www.instagram.com/s_qubemedia?igsh=eDNkbm50NW5oazJ2&utm_source=qr",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "S QUBE MEDIA HOUSE",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

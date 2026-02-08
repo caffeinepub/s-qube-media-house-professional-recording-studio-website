@@ -1,0 +1,28 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Update Instagram URL across footer and contact section",
+  "requirements": [
+    {
+      "id": "REQ-4",
+      "summary": "Replace all existing Instagram links in the UI with the provided Instagram URL (footer social icon + Contact section Instagram card).",
+      "acceptanceCriteria": [
+        "In `frontend/src/components/Footer.tsx`, the Instagram social link `href` is updated to `https://www.instagram.com/s_qubemedia?igsh=eDNkbm50NW5oazJ2&utm_source=qr`.",
+        "In `frontend/src/components/Contact.tsx`, the Instagram contact card `link` is updated to `https://www.instagram.com/s_qubemedia?igsh=eDNkbm50NW5oazJ2&utm_source=qr`.",
+        "Clicking the Instagram icon in the footer and the Instagram link in the Contact section both open the updated Instagram URL in a new tab."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Footer.tsx",
+          "operation": "modify",
+          "description": "Update the Instagram entry in the `socialLinks` array to use the new URL exactly: https://www.instagram.com/s_qubemedia?igsh=eDNkbm50NW5oazJ2&utm_source=qr. Ensure it continues to open in a new tab via the existing `target=\"_blank\"` + `rel` attributes."
+        },
+        {
+          "path": "frontend/src/components/Contact.tsx",
+          "operation": "modify",
+          "description": "Update the Instagram card object inside `contactInfo` to set `link` to the new URL exactly: https://www.instagram.com/s_qubemedia?igsh=eDNkbm50NW5oazJ2&utm_source=qr. Keep the existing logic that sets `target=\"_blank\"` and `rel` for http(s) links."
+        }
+      ]
+    }
+  ]
+}
